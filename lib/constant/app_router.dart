@@ -8,7 +8,7 @@ import 'package:food_scanner_app/screen/preview_image_screen.dart';
 class AppRouter {
   AppRouter._();
 
-  static get initialRoutes => 'prediction/crop';
+  static get initialRoutes => '/';
 
   static get routes => {
     '/': (context) => HomeScreen(),
