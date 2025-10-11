@@ -49,10 +49,30 @@ class PreviewImageScreen extends StatelessWidget {
                         ElevatedButton(
                           onPressed: () {
                             // Logika Crop
+                            // Panggil provider crop image
+                            Provider.of<ImagePickerProvider>(
+                              context,
+                              listen: false,
+                            ).cropImage();
                           },
                           child: const Text("Crop Image"),
                         ),
                       ],
+                    );
+
+                  case ImagePickerError(message: final msg):
+                    return Center(
+                      child: Column(
+                        children: [
+                          Text(msg),
+                          ElevatedButton(
+                            onPressed: () => {
+                              Navigator.pushReplacementNamed(context, '/'),
+                            },
+                            child: child,
+                          ),
+                        ],
+                      ),
                     );
 
                   default:
