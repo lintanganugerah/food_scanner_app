@@ -1,4 +1,3 @@
-import 'package:food_scanner_app/screen/cropping_screen.dart';
 import 'package:food_scanner_app/screen/food_detail_screen.dart';
 import 'package:food_scanner_app/screen/home_screen.dart';
 import 'package:food_scanner_app/screen/live_feed_screen.dart';
@@ -16,6 +15,5 @@ class AppRouter {
     'prediction/result/foodDetail': (context) => FoodDetailScreen(),
     'prediction/previewImage': (context) => PreviewImageScreen(),
     'liveFeed': (context) => LiveFeedScreen(),
-    'prediction/crop': (context) => CroppingScreen(),
   };
 }
